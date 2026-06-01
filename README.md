@@ -1,6 +1,4 @@
-# AWS DevSecOps CI/CD Pipeline
-
-A production-ready, automated Infrastructure as Code (IaC) and Continuous Integration/Continuous Deployment (CI/CD) framework. This project provisions modular AWS cloud infrastructure using Terraform and deploys a containerized multi-tier application via a dynamic Jenkins automation pipeline.
+# as Code (IaC) and Continuous Integration/Continuous Deployment (CI/CD) framework. This project provisions modular AWS cloud infrastructure using Terraform and deploys a containerized multi-tier application via a dynamic Jenkins automation pipeline.
 
 ---
 
